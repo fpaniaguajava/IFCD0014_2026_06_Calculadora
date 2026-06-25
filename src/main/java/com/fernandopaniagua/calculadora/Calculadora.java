@@ -29,9 +29,6 @@ public class Calculadora {
      * @param b el segundo operando
      * @return la suma de a y b
      * 
-     * @example
-     * sumar(5, 3) retorna 8
-     * sumar(-5, 3) retorna -2
      */
     public int sumar(int a, int b) {
         return a + b;
@@ -45,10 +42,7 @@ public class Calculadora {
      * @param a el minuendo (número del cual se sustrae)
      * @param b el sustraendo (número que se sustrae)
      * @return la diferencia entre a y b
-     * 
-     * @example
-     * restar(10, 3) retorna 7
-     * restar(5, 10) retorna -5
+     *
      */
     public int restar(int a, int b) {
         return a - b;
@@ -63,10 +57,7 @@ public class Calculadora {
      * @param a el primer factor
      * @param b el segundo factor
      * @return el producto de a y b
-     * 
-     * @example
-     * multiplicar(4, 5) retorna 20
-     * multiplicar(-3, 4) retorna -12
+     *
      */
     public int multiplicar(int a, int b) {
         return a * b;
@@ -83,11 +74,7 @@ public class Calculadora {
      * @return el cociente de la división a / b
      * 
      * @throws ArithmeticException si el divisor {@code b} es cero
-     * 
-     * @example
-     * dividir(10, 2) retorna 5
-     * dividir(7, 2) retorna 3 (división entera)
-     * dividir(10, 0) lanza ArithmeticException
+     *
      */
     public int dividir(int a, int b) {
         if (b == 0) {
@@ -107,16 +94,13 @@ public class Calculadora {
      * @return el módulo (resto) de a % b
      * 
      * @throws ArithmeticException si el divisor {@code b} es cero
-     * 
-     * @example
-     * modulo(10, 3) retorna 1
-     * modulo(7, 4) retorna 3
-     * modulo(10, 0) lanza ArithmeticException
+     *
      * 
      * @see #dividir(int, int)
      */
     public int modulo(int a, int b) {
         if (b == 0) {
+            //Si el divisor es 0, lanza una excepción de tipo ArithmeticException
             throw new ArithmeticException("No se puede calcular el módulo con divisor cero");
         }
         return a % b;
@@ -138,12 +122,7 @@ public class Calculadora {
      * @param base el número base
      * @param exponente el exponente (potencia)
      * @return el resultado de base elevado a exponente
-     * 
-     * @example
-     * potencia(2, 3) retorna 8
-     * potencia(5, 0) retorna 1
-     * potencia(3, 4) retorna 81
-     * 
+     *
      * @see Math#pow(double, double)
      */
     public int potencia(int base, int exponente) {
@@ -159,11 +138,7 @@ public class Calculadora {
      * 
      * @param numero el número del cual calcular el valor absoluto
      * @return el valor absoluto de {@code numero}
-     * 
-     * @example
-     * valorAbsoluto(5) retorna 5
-     * valorAbsoluto(-5) retorna 5
-     * valorAbsoluto(0) retorna 0
+     *
      * 
      * @see Math#abs(int)
      */
