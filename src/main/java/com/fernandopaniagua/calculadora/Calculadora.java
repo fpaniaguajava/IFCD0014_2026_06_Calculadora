@@ -128,4 +128,21 @@ public class Calculadora {
     public int potencia(int base, int exponente) {
         return (int) Math.pow(base, exponente);
     }
+
+    /**
+     * Calcula el valor absoluto de un número entero.
+     *
+     * <p>Retorna el valor positivo del número, independientemente de su signo.
+     * El valor absoluto de un número negativo es su equivalente positivo,
+     * y el valor absoluto de un número positivo es él mismo.</p>
+     *
+     * @param numero el número del cual calcular el valor absoluto
+     * @return el valor absoluto de {@code numero}
+     *
+     *
+     * @see Math#abs(int)
+     */
+    public int valorAbsoluto(int numero) {
+        return Math.abs(numero);
+    }
 }
